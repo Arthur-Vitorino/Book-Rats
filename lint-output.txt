@@ -1,0 +1,69 @@
+﻿
+D:\Desenvolvimento\app\leitura-app\src\__tests__\cadastro.test.tsx
+  32:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  33:33  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+  39:35  warning  'getByText' is assigned a value but never used                                                         @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\grupos\[id].test.tsx
+  42:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  43:37  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\grupos\entrar.test.tsx
+  35:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  36:36  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\grupos\index.test.tsx
+  34:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  35:31  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\grupos\novo.test.tsx
+  34:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  35:34  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\index.test.tsx
+  32:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  33:30  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\leitura\index.test.tsx
+  34:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  35:32  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\leitura\novo.test.tsx
+  41:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  42:36  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\__tests__\perfil.test.tsx
+  43:3   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-var-requires')
+  44:31  warning  A `require()` style import is forbidden                                                                @typescript-eslint/no-require-imports
+
+D:\Desenvolvimento\app\leitura-app\src\app\grupos\[id].tsx
+   1:50  warning  'Alert' is defined but never used                   @typescript-eslint/no-unused-vars
+   2:21  warning  'Link' is defined but never used                    @typescript-eslint/no-unused-vars
+   7:10  warning  'Card' is defined but never used                    @typescript-eslint/no-unused-vars
+  13:10  warning  'format' is defined but never used                  @typescript-eslint/no-unused-vars
+  19:11  warning  'leiturasGrupo' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  20:11  warning  'usuario' is assigned a value but never used        @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\app\grupos\entrar.tsx
+  1:44  warning  'TouchableOpacity' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\app\grupos\index.tsx
+  1:50  warning  'Alert' is defined but never used  @typescript-eslint/no-unused-vars
+  9:10  warning  'Card' is defined but never used   @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\app\grupos\novo.tsx
+  1:44  warning  'TouchableOpacity' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\app\leitura\index.tsx
+  7:10  warning  'Card' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\app\perfil.tsx
+  1:22  warning  'TouchableOpacity' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Desenvolvimento\app\leitura-app\src\components\Button.tsx
+   1:46  warning  'View' is defined but never used             @typescript-eslint/no-unused-vars
+  53:7   warning  'styles' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 33 problems (0 errors, 33 warnings)
+  0 errors and 9 warnings potentially fixable with the `--fix` option.
+

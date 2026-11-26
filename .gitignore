@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build and production files
+build/
+dist/
+out/
+coverage/
+.next/
+.nuxt/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package manager and lock backups
+*.tgz
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+.pnpm-store/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache and temporary files
+.cache/
+.tmp/
+tmp/
+*.tmp
+*.temp
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Flutter/Dart (if applicable)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+
+# Android (if applicable)
+*.jks
+*.keystore
+local.properties
+
+# iOS (if applicable)
+Pods/
+DerivedData/
+*.xcuserstate
