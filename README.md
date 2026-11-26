@@ -1,6 +1,3 @@
-claude --resume 2a58a19d-32dc-4372-9861-9ca1a3082ffe
-claude --resume 2a58a19d-32dc-4372-9861-9ca1a3082ffe
-claude --resume 2a58a19d-32dc-4372-9861-9ca1a3082ffe
 # 📚 Leitura App
 
 Aplicativo de competição de leitura de livros desenvolvido com **React Native** e **Expo Go**. Registre sua leitura diária, crie ou participe de grupos e compita com amigos no leaderboard.
